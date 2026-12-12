@@ -1,0 +1,106 @@
+{
+  "window": {
+    "start": "2027-02-01T09:00:00Z",
+    "end": "2027-02-01T13:00:00Z"
+  },
+  "routes": [
+    {
+      "name": "Hold shelf exceptions",
+      "slots": [
+        {
+          "owner": "Iris",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T11:00:00Z"
+        },
+        {
+          "owner": "Kai",
+          "start": "2027-02-01T11:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ],
+      "acknowledgements": [
+        {
+          "owner": "Iris",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T11:00:00Z"
+        },
+        {
+          "owner": "Kai",
+          "start": "2027-02-01T11:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ]
+    },
+    {
+      "name": "Interbranch delivery exceptions",
+      "slots": [
+        {
+          "owner": "Iris",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T11:00:00Z"
+        },
+        {
+          "owner": "Noor",
+          "start": "2027-02-01T12:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ],
+      "acknowledgements": [
+        {
+          "owner": "Iris",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T11:00:00Z"
+        },
+        {
+          "owner": "Noor",
+          "start": "2027-02-01T12:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ]
+    },
+    {
+      "name": "Study room booking exceptions",
+      "slots": [
+        {
+          "owner": "Luz",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ],
+      "acknowledgements": [
+        {
+          "owner": "Luz",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "name": "Book repair queue exceptions",
+      "slots": [
+        {
+          "owner": "Mae",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T12:00:00Z"
+        },
+        {
+          "owner": "Ari",
+          "start": "2027-02-01T11:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ],
+      "acknowledgements": [
+        {
+          "owner": "Mae",
+          "start": "2027-02-01T09:00:00Z",
+          "end": "2027-02-01T12:00:00Z"
+        },
+        {
+          "owner": "Ari",
+          "start": "2027-02-01T11:00:00Z",
+          "end": "2027-02-01T13:00:00Z"
+        }
+      ]
+    }
+  ]
+}
